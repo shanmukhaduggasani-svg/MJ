@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Jackson — King of Pop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav>
+    <a href="#" onclick="showSection('hero')"        id="nav-hero">Home</a>
+    <a href="#" onclick="showSection('slideshow')"   id="nav-slideshow">Iconic Moments</a>
+    <a href="#" onclick="showSection('about')"       id="nav-about">Biography</a>
+    <a href="#" onclick="showSection('impact')"      id="nav-impact">Legacy</a>
+    <a href="#" onclick="showSection('albums')"      id="nav-albums">Albums</a>
+    <a href="#" onclick="showSection('awards')"      id="nav-awards">Awards</a>
+    <a href="#" onclick="showSection('controversy')" id="nav-controversy">Controversy</a>
+    <a href="#" onclick="showSection('moonwalk')"    id="nav-moonwalk">The Moonwalk</a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <div id="hero" style="display:flex;">
+    <div class="hero-spotlight"></div>
+    <img
+      class="hero-silhouette"
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson_in_1988.jpg/800px-Michael_Jackson_in_1988.jpg"
+      alt="Michael Jackson silhouette"
+    />
+    <div class="hero-glow"></div>
+    <div class="hero-ground-shadow"></div>
+    <div class="hero-floor"></div>
+    <div class="sparkles" id="sparkles"></div>
+
+    <div class="hero-text">
+      <span class="king-badge">★ &nbsp; The Greatest Entertainer of All Time &nbsp; ★</span>
+      <span class="mj-name">MICHAEL<br>JACKSON</span>
+      <span class="king-of-pop-title">The &nbsp; King &nbsp; of &nbsp; Pop</span>
+      <span class="mj-dates">August 29, 1958 &mdash; June 25, 2009</span>
+    </div>
+
+    <div class="scroll-cue">
+      <div class="scroll-line"></div>
+      <span>Explore</span>
+    </div>
+  </div>
+
+  <!-- ===== ICONIC PICTURES SLIDESHOW ===== -->
+  <div id="slideshow-section">
+    <div class="slideshow-header">
+      <div class="slideshow-eyebrow">★ &nbsp; Visual Chronicle &nbsp; ★</div>
+      <h2 class="slideshow-title">Iconic Moments</h2>
+      <p class="slideshow-sub">A life lived in the spotlight — through the lens of history</p>
+    </div>
+
+    <div class="slide-stage">
+      <div class="slide-main" id="slideMain"></div>
+      <button class="slide-arrow prev" onclick="changeSlide(-1)">&#8592;</button>
+      <button class="slide-arrow next" onclick="changeSlide(1)">&#8594;</button>
+    </div>
+
+    <div class="slide-progress" id="slideProgress"></div>
+    <div class="slide-thumbs" id="slideThumbs"></div>
+  </div>
+
+  <!-- ===== BIOGRAPHY ===== -->
+  <section id="about-section">
+    <div class="section-container">
+      <h2 class="section-title">Biography</h2>
+
+      <div class="news-ticker">
+        <div class="ticker-track">
+          <span>Jackson 5 sign with Motown Records — 1969</span>
+          <span>Thriller becomes best-selling album of all time — 1982</span>
+          <span>Michael debuts the Moonwalk on national TV — May 16, 1983</span>
+          <span>Record 8 Grammy Awards in a single night — 1984</span>
+          <span>Dangerous World Tour grosses $100M — 1992</span>
+          <span>Guinness: Most Successful Entertainer of All Time — 2002</span>
+          <span>This Is It — the final comeback — 2009</span>
+          <span>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsXqXI83XGHnjQ3OmiXd7plRm-gdo_jlAeqg&s"
+                 alt="Thriller" class="ticker-img">
+          </span>
+          <span>Jackson 5 sign with Motown Records — 1969</span>
+          <span>Thriller becomes best-selling album of all time — 1982</span>
+          <span>Michael debuts the Moonwalk on national TV — May 16, 1983</span>
+          <span>Record 8 Grammy Awards in a single night — 1984</span>
+          <span>Dangerous World Tour grosses $100M — 1992</span>
+          <span>Guinness: Most Successful Entertainer of All Time — 2002</span>
+          <span>This Is It — the final comeback — 2009</span>
+        </div>
+      </div>
+
+      <div class="bio-grid">
+        <div class="bio-image-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg/800px-Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg"
+               alt="Michael Jackson — Dangerous World Tour 1993"/>
+          <p class="photo-caption">Dangerous World Tour · Bucharest · 1992</p>
+        </div>
+
+        <div class="bio-text">
+          <h3>Early Life — Gary, Indiana</h3>
+          <p>Born on <strong style="color:var(--gold)">August 29, 1958</strong>, in Gary, Indiana, Michael Joseph Jackson was the eighth of ten children in a working-class African-American family. His extraordinary musical gifts were apparent almost from birth.</p>
+          <div class="highlight-moment">
+            <strong>★ The Jackson 5 — 1964</strong>
+            <p>At just six years old, Michael joined his brothers to form The Jackson 5. His stunning vocal ability and natural stage presence set him apart from the very first performance.</p>
+          </div>
+          <p>Under the strict tutelage of his father Joseph Jackson, the brothers rehearsed relentlessly. Michael's talent was undeniable — his voice possessed a purity and emotional depth that no child should have been capable of producing.</p>
+          <div class="highlight-moment">
+            <strong>★ Motown Signing — 1969</strong>
+            <p>The Jackson 5 signed with Motown Records, and their first four singles all reached number one on the Billboard Hot 100 — an unprecedented feat that launched Michael onto the world stage at just eleven.</p>
+          </div>
+          <h3 style="margin-top:28px;">The Solo Ascent</h3>
+          <p>By 1979, <em style="color:var(--gold)">Off the Wall</em> — produced with Quincy Jones — became the first solo album to produce four Top 10 hits. But it was merely the prelude to something extraordinary.</p>
+          <div class="highlight-moment">
+            <strong>★ Thriller — 1982</strong>
+            <p>Thriller became the best-selling album of all time, with over 70 million copies sold. Michael won 8 Grammy Awards in a single night — a world record that stood for decades.</p>
+          </div>
+          <div class="highlight-moment">
+            <strong>★ "Motown 25" — May 16, 1983</strong>
+            <p>Michael debuted the Moonwalk on national television. Fred Astaire reportedly called the next morning to say it was the greatest thing he had ever seen a dancer do.</p>
+          </div>
+          <h3 style="margin-top:28px;">Legacy &amp; Final Years</h3>
+          <p>He passed away on <strong style="color:var(--gold)">June 25, 2009</strong>, while preparing for his comeback tour "This Is It" — 50 sold-out nights at the O2 Arena in London. He was 50 years old.</p>
+          <div class="highlight-moment">
+            <strong>★ Global Charity Impact</strong>
+            <p>Michael Jackson donated over $300 million to charity — more than any other entertainer in recorded history. He supported 39 charities worldwide and co-wrote "We Are the World."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="headline-strip">
+        <div class="headlines-grid">
+          <div class="headline-card">
+            <div class="headline-date">January 14, 1984</div>
+            <div class="headline-text">"Jackson Sweeps Grammys With Record Eight Awards"</div>
+            <div class="headline-sub">The 26th Grammy Awards ceremony belongs entirely to one man.</div>
+          </div>
+          <div class="headline-card">
+            <div class="headline-date">March 25, 1983</div>
+            <div class="headline-text">"America Watches In Disbelief As Jackson Defies Gravity"</div>
+            <div class="headline-sub">NBC switchboards overflow with calls demanding a repeat broadcast of the Moonwalk.</div>
+          </div>
+          <div class="headline-card">
+            <div class="headline-date">December 1, 1991</div>
+            <div class="headline-text">"Black or White Premieres In 27 Countries Simultaneously"</div>
+            <div class="headline-sub">An estimated 500 million viewers watch — the largest simultaneous broadcast in history at the time.</div>
+          </div>
+          <div class="headline-card">
+            <div class="headline-date">June 2002</div>
+            <div class="headline-text">"Guinness Confirms: Greatest Entertainer Who Ever Lived"</div>
+            <div class="headline-sub">Thirteen world records certified simultaneously.</div>
+          </div>
+          <div class="headline-card">
+            <div class="headline-date">April 14, 1993</div>
+            <div class="headline-text">"MJ Interview With Oprah Breaks 30-Year US Ratings Record"</div>
+            <div class="headline-sub">90 million American viewers tune in — the largest entertainment audience since 1962.</div>
+          </div>
+          <div class="headline-card">
+            <div class="headline-date">June 26, 2009</div>
+            <div class="headline-text">"The World Mourns: Michael Jackson Is Gone"</div>
+            <div class="headline-sub">Google briefly goes down, mistaking the surge of searches for a cyberattack.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="photo-gallery">
+        <div class="photo-gallery-title">Through the Lens — A Life Photographed</div>
+        <div class="gallery-masonry">
+          <div class="gallery-item tall">
+            <img src="C:\Users\shanm\Downloads\files\news.webp" alt="Bad Era 1988"/>
+            <div class="gallery-overlay"><div class="gallery-caption">Bad Era · 1988</div></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg/400px-Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg" alt="Dangerous Tour"/>
+            <div class="gallery-overlay"><div class="gallery-caption">Dangerous Tour · 1993</div></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Jackson_wax_figure_2.jpg/400px-Michael_Jackson_wax_figure_2.jpg" alt="Iconic Pose"/>
+            <div class="gallery-overlay"><div class="gallery-caption">Iconic Pose</div></div>
+          </div>
+          <div class="gallery-item wide">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg/800px-Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg" alt="Stage" style="object-position:center 30%"/>
+            <div class="gallery-overlay"><div class="gallery-caption">The Stage Was His Cathedral</div></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson_in_1988.jpg/400px-Michael_Jackson_in_1988.jpg" alt="Close Up" style="object-position:center 10%"/>
+            <div class="gallery-overlay"><div class="gallery-caption">The Gaze · 1988</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEGACY ===== -->
+  <section id="impact-section">
+    <div class="section-container">
+      <h2 class="section-title">Legacy &amp; Cultural Impact</h2>
+      <img class="impact-hero-img"
+           src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg/1200px-Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg"
+           alt="MJ Dangerous Tour"/>
+      <div class="impact-columns">
+        <div class="impact-col">
+          <h3>Music &amp; Innovation</h3>
+          <p>Michael Jackson didn't just make music — he redefined what music could be. Artists including Beyoncé, Justin Timberlake, Bruno Mars, and The Weeknd cite him as their primary influence. He popularised short-form musical film through Thriller, Billie Jean, and Smooth Criminal — transforming MTV into the global cultural engine it became.</p>
+        </div>
+        <div class="impact-col">
+          <h3>Dance &amp; Movement</h3>
+          <p>The Moonwalk. The anti-gravity lean. The toe-stand. Michael's physical vocabulary was unprecedented — a synthesis of Bob Fosse's jazz isolation, James Brown's footwork, and something wholly his own. Choreographers who worked with him describe watching him move as witnessing a different relationship between body and music than any human had previously demonstrated.</p>
+        </div>
+        <div class="impact-col">
+          <h3>Racial Barriers Broken</h3>
+          <p>When MTV launched in 1981, it was an almost exclusively white rock channel. CBS president Walter Yetnikoff threatened to pull the entire Columbia Records roster unless they aired Billie Jean. They aired it. Michael Jackson broke open MTV and fundamentally changed who was allowed to occupy the centre of American popular culture.</p>
+        </div>
+      </div>
+
+      <div class="quote-section">
+        <div class="quote-block">
+          <p class="quote-text">He is the greatest entertainer who has ever lived. What he did with his body was beyond dance — it was communication in a language that needed no translation.</p>
+          <p class="quote-attr">— Fred Astaire, 1983</p>
+        </div>
+        <div class="quote-block">
+          <p class="quote-text">Before Michael, there was no template for what we do. Every single one of us who came after him was trying, in different ways, to do something that came close to what he already perfected.</p>
+          <p class="quote-attr">— Beyoncé Knowles-Carter</p>
+        </div>
+        <div class="quote-block">
+          <p class="quote-text">Michael Jackson made me believe that if you had a gift and dedicated your entire life to it, you could become something the world had never seen before.</p>
+          <p class="quote-attr">— Justin Timberlake</p>
+        </div>
+        <div class="quote-block">
+          <p class="quote-text">Thriller didn't just change music. It changed what a Black artist was allowed to be in America. He kicked the door open for all of us.</p>
+          <p class="quote-attr">— Usher Raymond</p>
+        </div>
+      </div>
+
+      <div class="legacy-photo-strip">
+        <div class="strip-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson_in_1988.jpg/400px-Michael_Jackson_in_1988.jpg" alt="Bad" style="object-position:top"/>
+          <div class="strip-label">Bad · 1987</div>
+        </div>
+        <div class="strip-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg/400px-Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg" alt="Dangerous"/>
+          <div class="strip-label">Dangerous · 1991</div>
+        </div>
+        <div class="strip-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Jackson_wax_figure_2.jpg/400px-Michael_Jackson_wax_figure_2.jpg" alt="HIStory"/>
+          <div class="strip-label">HIStory · 1995</div>
+        </div>
+        <div class="strip-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson_in_1988.jpg/400px-Michael_Jackson_in_1988.jpg" alt="Invincible" style="object-position:center 30%"/>
+          <div class="strip-label">Invincible · 2001</div>
+        </div>
+        <div class="strip-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg/400px-Michael_Jackson_Dangerous_World_Tour_1993_cropped.jpg" alt="This Is It" style="object-position:center 10%"/>
+          <div class="strip-label">This Is It · 2009</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ALBUMS ===== -->
+  <section id="albums-section">
+    <div class="section-container">
+      <h2 class="section-title">Discography</h2>
+      <div class="grammy-player">
+        <div class="disc-wrap">
+          <div class="vinyl-disc" id="vinylDisc">
+            <img class="vinyl-img"
+                 src="night.jpg"
+                 alt="MJ Vinyl" id="discImg"/>
+            <div class="vinyl-rings"></div>
+            <div class="vinyl-center"></div>
+          </div>
+        </div>
+        <div style="text-align:center">
+          <div class="now-playing-title">NOW PLAYING</div>
+          <div class="song-name-display" id="songDisplay">— Select a track —</div>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="time-labels">
+            <span id="currentTime">0:00</span>
+            <span id="totalTime">0:00</span>
+          </div>
+        </div>
+        <div class="player-controls">
+          <button class="ctrl-btn" onclick="prevSong()">&#9664;&#9664;</button>
+          <button class="ctrl-btn play-btn" id="playBtn" onclick="togglePlay()">&#9654;</button>
+          <button class="ctrl-btn" onclick="stopSong()">&#9632;</button>
+          <button class="ctrl-btn" onclick="nextSong()">&#9654;&#9654;</button>
+        </div>
+      </div>
+      <div class="songs-grid" id="songsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== AWARDS ===== -->
+  <section id="awards-section">
+    <div class="section-container">
+      <h2 class="section-title">Awards &amp; Honours</h2>
+      <div class="awards-grid">
+        <div class="award-card"><span class="award-number">13</span><div class="award-label">Grammy Awards</div></div>
+        <div class="award-card"><span class="award-number">26</span><div class="award-label">American Music Awards</div></div>
+        <div class="award-card"><span class="award-number">40</span><div class="award-label">Billboard Awards</div></div>
+        <div class="award-card"><span class="award-number">70M+</span><div class="award-label">Thriller copies sold</div></div>
+        <div class="award-card"><span class="award-number">750M+</span><div class="award-label">Total records sold</div></div>
+        <div class="award-card"><span class="award-number">$300M</span><div class="award-label">Donated to charity</div></div>
+      </div>
+
+      <div class="awards-timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">1971</div>
+          <div class="timeline-title">First Solo #1 Hit — "Got to Be There"</div>
+          <div class="timeline-desc">At age 13, Michael's debut solo single launched him as a generational talent. His voice at 13 stunned Motown producers who assumed they were working with an adult.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1979</div>
+          <div class="timeline-title">Off the Wall — A Revolution in Sound</div>
+          <div class="timeline-desc">First solo artist to score four Top 10 singles from one album. Produced with Quincy Jones, fusing disco, funk, soft rock, and ballad in a way no one had attempted.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1983</div>
+          <div class="timeline-title">The Moonwalk Debuts — A Nation Stops</div>
+          <div class="timeline-desc">On May 16, 1983, Michael debuted the Moonwalk during Billie Jean at Motown 25. An audience of 47 million viewers witnessed a moment that defined an era.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1984</div>
+          <div class="timeline-title">Record 8 Grammy Awards in One Night</div>
+          <div class="timeline-desc">At the 26th Grammy Awards, Michael swept the ceremony for Thriller, winning eight awards including Album of the Year.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1984</div>
+          <div class="timeline-title">Presidential Recognition — Ronald Reagan</div>
+          <div class="timeline-desc">President Ronald Reagan presented Michael with a White House commendation — the first pop star ever to receive formal presidential recognition.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1993</div>
+          <div class="timeline-title">Grammy Legend Award</div>
+          <div class="timeline-desc">Received the Grammy Legend Award, recognising his extraordinary contributions to the music industry over three decades.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1997</div>
+          <div class="timeline-title">Rock and Roll Hall of Fame — The Jackson 5</div>
+          <div class="timeline-desc">Inducted alongside his brothers, cementing the group's status as one of the most commercially significant acts in Motown history.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2001</div>
+          <div class="timeline-title">Rock and Roll Hall of Fame — Solo Inductee</div>
+          <div class="timeline-desc">Inducted as a solo artist — making Michael one of a small number of artists inducted twice into the Rock and Roll Hall of Fame.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2002</div>
+          <div class="timeline-title">Guinness: Greatest Entertainer of All Time</div>
+          <div class="timeline-desc">Officially recognised by Guinness World Records as the Most Successful Entertainer of All Time. Thirteen world records certified simultaneously.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTROVERSY ===== -->
+  <section id="controversy-section">
+    <div class="section-container">
+      <h2 class="section-title">Controversy</h2>
+      <div class="controversy-warning">
+        <p>The following section contains factual and documented accounts from public record, court documents, and investigative journalism.</p>
+      </div>
+      <div class="controversy-grid">
+        <div class="controversy-block">
+          <h3>Child Abuse Allegations — 1993 &amp; 2003</h3>
+          <p>In 1993, Jordan Chandler's family made accusations of sexual abuse. After months of inquiry, a Santa Barbara grand jury declined to indict. Michael settled the civil lawsuit for a reported $23 million without any admission of guilt.</p>
+          <p>In 2005, Michael was tried on ten counts of child molestation and conspiracy. After a 14-week trial with 140 witnesses, the jury acquitted him on all counts on June 13, 2005.</p>
+          <div class="epstein-note"><p>Michael Jackson was never convicted of any crime. The documentary "Leaving Neverland" (2019) reignited debate posthumously, though multiple witnesses and court documents have since challenged its claims.</p></div>
+        </div>
+        <div class="controversy-block">
+          <h3>The Epstein Files — MJ Connection</h3>
+          <p>In early 2025, the unsealing of Epstein-related documents prompted scrutiny of numerous public figures. Michael Jackson's name appeared in depositions — however, no document placed him at any Epstein property, nor was he named as a participant in any alleged criminal activity.</p>
+          <div class="epstein-note"><p>As of 2025, no credible evidence or legal allegation has linked Michael Jackson to Epstein's criminal enterprise. Michael died in 2009 — a decade before the full scope of Epstein's crimes came to public light.</p></div>
+        </div>
+        <div class="controversy-block">
+          <h3>Skin Condition &amp; Changing Appearance</h3>
+          <p>In 1993, Michael publicly confirmed he had vitiligo and lupus. His dermatologist, multiple physicians, and the coroner's autopsy report all confirmed these diagnoses. His perceived cosmetic surgeries became a cultural flashpoint about race, beauty standards, and the destructive gaze placed on Black artists forced into the spotlight since childhood.</p>
+        </div>
+        <div class="controversy-block">
+          <h3>Neverland Ranch &amp; Child Friendships</h3>
+          <p>Michael's 2,700-acre Neverland Ranch — complete with an amusement park, zoo, and cinema — became both a symbol of wealth and controversy. His close friendships with children were viewed by many through the lens of his own well-documented arrested development — a man denied a childhood by his father's commercial exploitation.</p>
+          <div class="epstein-note"><p>The 2005 jury that examined extensive evidence over 14 weeks concluded: not guilty on all ten counts.</p></div>
+        </div>
+        <div class="controversy-block">
+          <h3>Propofol &amp; The Death of Michael Jackson</h3>
+          <p>Michael Jackson died on June 25, 2009, from acute propofol and benzodiazepine intoxication. His personal physician Dr. Conrad Murray had been administering propofol — a surgical anaesthetic — as a sleep aid. Murray was convicted of involuntary manslaughter in 2011 and served two years of a four-year sentence.</p>
+          <div class="epstein-note"><p>Michael was 50 years old at the time of his death. Those who watched his final "This Is It" rehearsals described him as in extraordinary form.</p></div>
+        </div>
+        <div class="controversy-block">
+          <h3>Financial Struggles &amp; ATV Catalogue</h3>
+          <p>Despite being one of the best-selling artists of all time, Michael faced profound financial difficulties stemming from loans secured against his Sony/ATV catalogue — purchased for $47.5 million in 1985, which included the entire Beatles publishing library. By 2007, his debts were estimated at over $400 million.</p>
+          <div class="epstein-note"><p>The ATV catalogue sold for approximately $750 million in 2016 — seven years after his death. His estate has earned over $2 billion since 2009.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOONWALK ===== -->
+  <section id="moonwalk-section">
+    <div class="section-container" style="width:100%;max-width:960px;margin:0 auto">
+      <h2 class="moonwalk-title">The Moonwalk — Motown 25, May 16, 1983</h2>
+      <div class="video-frame">
+        <iframe id="moonwalkVideo"
+          src="https://www.youtube.com/embed/mmFIrYMzEh4?autoplay=1&rel=0&modestbranding=1"
+          title="Michael Jackson Moonwalk"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+    <div id="heehee-display">
+      <div class="heehee-text">Hee Hee!</div>
+      <div class="heehee-sub">— The King of Pop, forever —</div>
+    </div>
+  </section>
+
+  <audio id="audioPlayer"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
